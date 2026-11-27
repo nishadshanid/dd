@@ -51,7 +51,7 @@
           "id": "t3",
           "title": "Professor X, Magneto – Character Journeys",
           "format": "short",
-          "status": "planned",
+          "status": "done",
           "date": "2026-11-20",
           "times": {
             "short": "20:00"
@@ -1731,6 +1731,6 @@
       ]
     }
   },
-  "_rev": 5,
-  "updatedAt": "2026-11-27T09:45:21.704Z"
+  "_rev": 6,
+  "updatedAt": "2026-11-27T09:45:28.138Z"
 }
