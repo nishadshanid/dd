@@ -20,7 +20,7 @@
           "id": "t4",
           "title": "X2: X-Men United – Full Movie Recap",
           "format": "both",
-          "status": "planned",
+          "status": "done",
           "date": "2026-11-19",
           "times": {
             "long": "18:00",
@@ -1731,6 +1731,6 @@
       ]
     }
   },
-  "_rev": 4,
-  "updatedAt": "2026-11-20T20:00:09.820Z"
+  "_rev": 5,
+  "updatedAt": "2026-11-27T09:45:21.704Z"
 }
